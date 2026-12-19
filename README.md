@@ -1,4 +1,4 @@
-# Programação de Aplicativos Móveis
+# Programação De Dispositivos Móveis
 
 **[Apostila em PDF](./apostila-flutter.pdf)** · Versão 1.1 · Dezembro de 2026 · 267 páginas
 
